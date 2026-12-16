@@ -40,8 +40,9 @@
       <span>Patinhas </span>
     </div>
     <nav class="abas" role="tablist" aria-label="Navegação principal">
-      <button class="aba-botao ativo" role="tab" aria-selected="true" data-aba="cachorros">Cachorrinhos</button>
-      <button class="aba-botao" role="tab" aria-selected="false" data-aba="doacoes">Doações</button>
+      <button class="aba-botao ativo" role="tab" aria-selected="true" data-aba="home">Home</button>
+      <button class="aba-botao" role="tab" aria-selected="true" data-aba="doacoes">Doações</button>
+      <button class="aba-botao" role="tab" aria-selected="false" data-aba="cachorros">Adoção</button>
       <button class="aba-botao" role="tab" aria-selected="false" data-aba="chat">Chat</button>
       <button class="aba-botao" role="tab" aria-selected="false" data-aba="contato">Contatos</button>
     </nav>
@@ -50,17 +51,9 @@
 
 <main>
 
-  <!-- ABA 1: Cards dos cachorros -->
-  <section id="cachorros" class="aba-secao ativo">
+  <!-- ABA 1: Home -->
+  <section id="home" class="aba-secao ativo">
 
-    <div class="hero">
-      <h1>Cada focinho merece um cantinho</h1>
-      <p class="hero-texto">Cada cachorro aqui já passou por momentos difíceis e está pronto pra ganhar uma família. Dá uma olhada em quem está esperando por você.</p>
-    </div>
-
-    <div class="cards-grade" id="listaCachorros">
-      <!-- os cards são inseridos aqui pelo script.js a partir da lista de cachorros -->
-    </div>
   </section>
 
   <!-- ABA 2: Doações -->
@@ -136,7 +129,20 @@
 
   </section>
 
-  <!-- ABA 3: Chat ao vivo -->
+  <!-- ABA 3: Cards dos cachorros -->
+  <section id="cachorros" class="aba-secao">
+
+    <div class="hero">
+      <h1>Cada focinho merece um cantinho</h1>
+      <p class="hero-texto">Cada cachorro aqui já passou por momentos difíceis e está pronto pra ganhar uma família. Dá uma olhada em quem está esperando por você.</p>
+    </div>
+
+    <div class="cards-grade" id="listaCachorros">
+      <!-- os cards são inseridos aqui pelo script.js a partir da lista de cachorros -->
+    </div>
+  </section>
+
+  <!-- ABA 4: Chat ao vivo -->
   <section id="chat" class="aba-secao">
 
     <div class="hero">
@@ -154,7 +160,7 @@
 
   </section>
 
-  <!-- ABA 4: Contatos -->
+  <!-- ABA 5: Contatos -->
   <section id="contato" class="aba-secao">
     <div class="contato-caixa">
       <h2>Quer dar um novo lar pra um deles?</h2>
