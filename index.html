@@ -52,8 +52,77 @@
 <main>
 
   <!-- ABA 1: Home -->
-  <section id="home" class="aba-secao ativo">
+  <section id="home" class="aba-secao ativo" aria-labelledby="titulo-home">
+    <div class="home-hero">
+      <div class="home-hero-conteudo">
+        <p class="home-sobretitulo"><span aria-hidden="true">♥</span> Um abrigo, muitos recomeços</p>
+        <h1 id="titulo-home">Todo cachorro merece ser escolhido.</h1>
+        <p class="home-introducao">No Patinhas, cada resgate recebe cuidado, tempo e carinho até encontrar uma família. Você pode mudar uma história hoje.</p>
+        <div class="home-acoes">
+          <button class="botao-principal" type="button" data-ir-para="cachorros">Conheça os doguinhos <span aria-hidden="true">→</span></button>
+          <button class="botao-secundario" type="button" data-ir-para="doacoes">Quero ajudar o abrigo</button>
+        </div>
+      </div>
+      <div class="home-hero-fotos" aria-label="Cachorros esperando por um lar">
+        <div class="foto-principal">
+          <img src="Imagens/Cães/ImagemMoana.jpeg" alt="Moana, cachorra disponível para adoção">
+        </div>
+        <div class="foto-secundaria">
+          <img src="Imagens/Cães/ImagemLord.jpeg" alt="Lord, cachorro disponível para adoção">
+        </div>
+        <p class="selo-hero"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#icone-pata"></use></svg><span>Carinho também<br>é um lar</span></p>
+      </div>
+    </div>
 
+    <section class="home-caminhos" aria-labelledby="titulo-caminhos">
+      <div class="titulo-secao">
+        <p class="sobretitulo">Toda ajuda conta</p>
+        <h2 id="titulo-caminhos">Existem muitas formas de fazer parte</h2>
+      </div>
+      <div class="caminhos-grade">
+        <article class="caminho-card caminho-adocao">
+          <span class="caminho-icone" aria-hidden="true">⌂</span>
+          <h3>Adote com carinho</h3>
+          <p>Conheça quem está esperando uma família e encontre um companheiro para a vida.</p>
+          <button class="link-acao" type="button" data-ir-para="cachorros">Ver adoções <span aria-hidden="true">→</span></button>
+        </article>
+        <article class="caminho-card caminho-doacao">
+          <span class="caminho-icone" aria-hidden="true">♡</span>
+          <h3>Doe esperança</h3>
+          <p>Ração, cuidados veterinários e conforto começam com uma contribuição como a sua.</p>
+          <button class="link-acao" type="button" data-ir-para="doacoes">Fazer uma doação <span aria-hidden="true">→</span></button>
+        </article>
+        <article class="caminho-card caminho-contato">
+          <span class="caminho-icone" aria-hidden="true">✉</span>
+          <h3>Fale com a gente</h3>
+          <p>Tem uma dúvida, quer oferecer ajuda ou saber mais sobre algum doguinho?</p>
+          <button class="link-acao" type="button" data-ir-para="contato">Entrar em contato <span aria-hidden="true">→</span></button>
+        </article>
+      </div>
+    </section>
+
+    <!-- Edite os parágrafos abaixo para contar a história real do seu abrigo. -->
+    <section class="historia-abrigo" aria-labelledby="titulo-historia">
+      <div class="historia-imagem">
+        <img src="Imagens/Cães/ImagemLord.jpeg" alt="Lord recebendo uma nova chance no abrigo">
+        <span class="historia-etiqueta">Nossa história</span>
+      </div>
+      <div class="historia-conteudo">
+        <p class="sobretitulo">De coração aberto</p>
+        <h2 id="titulo-historia">O abrigo nasceu para transformar abandono em afeto.</h2>
+        <p>O Patinhas começou com a vontade de oferecer uma segunda chance a cães que precisavam de segurança, cuidado e amor. Desde então, cada resgate nos lembra que uma vida pode mudar quando alguém decide ajudar.</p>
+        <p>Aqui, os doguinhos recebem acolhimento enquanto aguardam uma família responsável. Nossa maior recompensa é vê-los partir para um lar onde possam ser amados todos os dias.</p>
+        <button class="botao-historia" type="button" data-ir-para="contato">Quero fazer parte dessa história</button>
+      </div>
+    </section>
+
+    <section class="chamada-final" aria-labelledby="titulo-chamada-final">
+      <div>
+        <p class="sobretitulo">Um gesto pode mudar tudo</p>
+        <h2 id="titulo-chamada-final">Eles não precisam de muito. Só de uma chance.</h2>
+      </div>
+      <button class="botao-principal" type="button" data-ir-para="doacoes">Ajudar agora <span aria-hidden="true">→</span></button>
+    </section>
   </section>
 
   <!-- ABA 2: Doações -->

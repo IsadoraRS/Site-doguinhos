@@ -155,6 +155,178 @@ main {
   display: block;
 }
 
+/* ---------- Home ---------- */
+
+.home-hero {
+  min-height: 590px;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 56px;
+  padding: 58px 0 66px;
+}
+
+.home-sobretitulo,
+.sobretitulo {
+  color: var(--terracota);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.home-sobretitulo span {
+  display: inline-grid;
+  place-items: center;
+  width: 21px;
+  height: 21px;
+  margin-right: 7px;
+  border-radius: 50%;
+  background: var(--terracota);
+  color: var(--branco-cartao);
+  font-size: 12px;
+  letter-spacing: 0;
+}
+
+.home-hero h1 {
+  max-width: 650px;
+  margin-top: 14px;
+  font-size: clamp(42px, 5vw, 64px);
+  font-weight: 600;
+  letter-spacing: -0.035em;
+}
+
+.home-introducao {
+  max-width: 54ch;
+  margin-top: 22px;
+  color: var(--verde-pinho);
+  font-size: 18px;
+}
+
+.home-acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.botao-principal,
+.botao-secundario,
+.botao-historia {
+  border: none;
+  border-radius: 999px;
+  padding: 14px 22px;
+  font-family: "Nunito Sans", sans-serif;
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.botao-principal {
+  background: var(--mostarda);
+  color: var(--verde-pinho-escuro);
+}
+
+.botao-principal:hover { background: var(--mostarda-escuro); transform: translateY(-2px); }
+
+.botao-secundario {
+  background: transparent;
+  border: 1px solid rgba(47, 74, 61, 0.35);
+  color: var(--verde-pinho);
+}
+
+.botao-secundario:hover { background: rgba(47, 74, 61, 0.08); }
+
+.home-hero-fotos {
+  position: relative;
+  min-height: 450px;
+}
+
+.foto-principal,
+.foto-secundaria {
+  overflow: hidden;
+  background: #e7dfc6;
+  box-shadow: 0 18px 35px rgba(58, 46, 34, 0.13);
+}
+
+.foto-principal {
+  position: absolute;
+  width: 78%;
+  height: 420px;
+  top: 0;
+  right: 0;
+  border-radius: 160px 160px 24px 24px;
+}
+
+.foto-secundaria {
+  position: absolute;
+  width: 42%;
+  height: 190px;
+  left: 0;
+  bottom: 0;
+  border: 7px solid var(--pergaminho);
+  border-radius: 22px;
+}
+
+.foto-principal img,
+.foto-secundaria img,
+.historia-imagem img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.foto-principal img { object-position: 50% 35%; }
+
+.selo-hero {
+  position: absolute;
+  z-index: 1;
+  top: 52%;
+  left: 4%;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 16px;
+  border-radius: 14px;
+  background: var(--verde-pinho);
+  color: var(--pergaminho);
+  font-family: "Fraunces", serif;
+  font-size: 15px;
+  line-height: 1.15;
+  box-shadow: 0 10px 20px rgba(33, 54, 44, 0.22);
+}
+
+.selo-hero svg { width: 26px; height: 26px; fill: var(--mostarda); }
+
+.home-caminhos { padding: 68px 0; border-top: 1px solid rgba(47, 74, 61, 0.17); }
+.titulo-secao { max-width: 600px; }
+.titulo-secao h2, .historia-conteudo h2, .chamada-final h2 { margin-top: 8px; font-size: clamp(30px, 3vw, 40px); }
+
+.caminhos-grade {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 30px;
+}
+
+.caminho-card { padding: 28px; border-radius: 18px; }
+.caminho-adocao { background: var(--branco-cartao); }
+.caminho-doacao { background: #e8cf94; }
+.caminho-contato { background: #cad7c9; }
+.caminho-icone { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; background: var(--verde-pinho); color: var(--mostarda); font-size: 23px; }
+.caminho-card h3 { margin-top: 18px; font-size: 22px; }
+.caminho-card p { margin-top: 9px; font-size: 15px; }
+.link-acao { margin-top: 21px; padding: 0; border: none; background: transparent; color: var(--verde-pinho); font-family: "Nunito Sans", sans-serif; font-size: 14px; font-weight: 800; cursor: pointer; }
+.link-acao:hover { color: var(--terracota); }
+
+.historia-abrigo { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 62px; align-items: center; padding: 72px 6.5%; border-radius: 28px; background: var(--branco-cartao); }
+.historia-imagem { position: relative; height: 390px; overflow: hidden; border-radius: 22px 110px 22px 22px; }
+.historia-imagem img { object-position: 55% center; }
+.historia-etiqueta { position: absolute; bottom: 15px; left: 15px; padding: 7px 12px; border-radius: 999px; background: var(--mostarda); color: var(--verde-pinho-escuro); font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; }
+.historia-conteudo > p:not(.sobretitulo) { margin-top: 16px; max-width: 55ch; }
+.botao-historia { margin-top: 26px; background: var(--verde-pinho); color: var(--pergaminho); }
+.botao-historia:hover { background: var(--verde-pinho-escuro); transform: translateY(-2px); }
+
+.chamada-final { display: flex; justify-content: space-between; align-items: center; gap: 30px; margin: 68px 0 0; padding: 44px 6.5%; border-radius: 22px; background: var(--verde-pinho); }
+.chamada-final .sobretitulo { color: var(--mostarda); }
+.chamada-final h2 { color: var(--pergaminho); max-width: 650px; }
+
 /* ---------- Hero ---------- */
 
 .hero {
@@ -575,6 +747,24 @@ main {
 /* ---------- Responsividade ---------- */
 
 @media (max-width: 640px) {
+  main { padding-bottom: 48px; }
+
+  .home-hero { grid-template-columns: 1fr; gap: 32px; min-height: auto; padding: 42px 0 50px; }
+  .home-hero h1 { font-size: 42px; }
+  .home-introducao { font-size: 16px; }
+  .home-hero-fotos { min-height: 330px; }
+  .foto-principal { width: 84%; height: 305px; }
+  .foto-secundaria { height: 140px; width: 43%; border-width: 5px; }
+  .selo-hero { top: 47%; left: 2%; padding: 10px 12px; font-size: 13px; }
+  .home-caminhos { padding: 48px 0; }
+  .caminhos-grade, .historia-abrigo { grid-template-columns: 1fr; }
+  .caminhos-grade { gap: 12px; margin-top: 24px; }
+  .caminho-card { padding: 24px; }
+  .historia-abrigo { gap: 32px; padding: 26px; border-radius: 22px; }
+  .historia-imagem { height: 275px; border-radius: 18px 80px 18px 18px; }
+  .chamada-final { display: block; margin-top: 48px; padding: 30px 26px; }
+  .chamada-final .botao-principal { width: 100%; margin-top: 24px; }
+
   .hero h1 {
     font-size: 32px;
   }

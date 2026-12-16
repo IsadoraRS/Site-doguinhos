@@ -66,6 +66,8 @@ const botaoCopiarPix = document.getElementById("botaoCopiarPix");
 
 const botaoAbrirChat = document.getElementById("botaoAbrirChat");
 
+const botoesIrParaAba = document.querySelectorAll("[data-ir-para]");
+
 
 // Controla se o visitante já escreveu a própria mensagem,
 // para não sobrescrever o que ele digitou.
@@ -465,6 +467,22 @@ botoesAbas.forEach(botao => {
         const nomeAba = this.dataset.aba;
 
         abrirAba(nomeAba);
+
+    });
+
+});
+
+
+// ==========================================================
+// CTAs DA HOME: levam o visitante diretamente para a ação
+// ==========================================================
+
+botoesIrParaAba.forEach(botao => {
+
+    botao.addEventListener("click", function() {
+
+        abrirAba(this.dataset.irPara);
+        window.scrollTo({ top: 0, behavior: "smooth" });
 
     });
 
